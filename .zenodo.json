@@ -1,0 +1,20 @@
+{
+  "title": "HZLMaminirinaRH-kit",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "description": "Outils légers de chargement, recherche et validation de corpus JSON/JSONL multilingues.",
+  "creators": [
+    {
+      "name": "HZLMaminirinaRH",
+      "orcid": "0009-0009-2048-2688"
+    }
+  ],
+  "keywords": [
+    "corpus",
+    "json",
+    "jsonl",
+    "text-search",
+    "validation",
+    "python"
+  ]
+}
