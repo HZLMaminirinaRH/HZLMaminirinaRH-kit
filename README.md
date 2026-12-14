@@ -1,5 +1,7 @@
 # HZLMaminirinaRH-kit
 
+[[https://img.shields.io/pypi/v/hzlmaminirinarh-kit]](https://pypi.org/project/hzlmaminirinarh-kit/) [[https://zenodo.org/badge/DOI/10.5281/zenodo.25181219.svg]](https://doi.org/10.5281/zenodo.25181219)
+
 Outils légers (zéro dépendance) pour charger, rechercher et valider des corpus structurés en **JSON** (format hiérarchique `chapitres -> entrees -> paragraphes`) ou **JSONL**.
 
 ## Installation
